@@ -20,7 +20,7 @@ In this tutorial, you learn how to:
 ## Prerequisites
 
 - A [Fabric-enabled workspace](https://learn.microsoft.com/en-us/fabric/fundamentals/create-workspaces) where you have the Contributor role or higher.
-- A [lakehouse with schemas enabled](https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-schemas#create-a-lakehouse-schema) that you have **Write** permission on. Create a new lakehouse named `lakehouse_sales` for this tutorial to avoid conflicts with existing tables.
+- A [lakehouse with schemas enabled](https://learn.microsoft.com/en-us/fabric/data-engineering/lakehouse-schemas#create-a-lakehouse-schema) that you have **Write** permission on. Create a new folder `Semantic Views` and in that folder a new lakehouse named `lakehouse_sales` for this tutorial to avoid conflicts with existing tables.
 
 In this preview, use a workspace without deployment pipeline, Git, or Power Platform solution connections and without workspace-level private links enabled. Check the [workspace restrictions](https://learn.microsoft.com/en-us/fabric/fundamentals/semantic-views-overview#publish-and-manage-views) before preparing the sample data.
 
